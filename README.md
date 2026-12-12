@@ -1,42 +1,47 @@
 <div align="center">
 
-# Hi there, I'm Sachin Pandit 👋
+# Hi, I'm Sachin Pandit 👋
 
-### Full-Stack Software Engineer & System Architect
-Building robust enterprise workflows, responsive multi-platform apps, and scalable web architectures.
+### Full-Stack Software Engineer · Enterprise Web, Mobile, PWA & AI Applications
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachinpandit1)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SachinPandit13)
+I design and ship production software end-to-end — from multi-tenant enterprise platforms and cross-platform mobile/PWA apps to AI-integrated workflows.
+
+[![Open to Freelance](https://img.shields.io/badge/Freelance-Open%20for%20Projects-22c55e?style=for-the-badge)](https://www.linkedin.com/in/sachinpandit1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sachinpandit1)
+[![GitHub](https://img.shields.io/badge/GitHub-SachinPandit13-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SachinPandit13)
+
+<br />
+
+<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="420" alt="Developer coding and architecting systems" />
 
 </div>
 
 ---
 
-### 🚀 About Me
-* **Current Focus:** Architecting large-scale enterprise resource planning (ERP) solutions, real-time APM telemetry consoles, and high-performance cross-platform applications.
-* **Core Philosophy:** Clean domain-driven structures, bulletproof state handling, and optimized end-to-end performance.
+### What I Build
+
+- **Enterprise Web Systems** — ERP modules, role-based admin consoles, reporting engines, and real-time telemetry dashboards built for scale and strict data integrity.
+- **Mobile & PWA Applications** — Fast, offline-ready Progressive Web Apps and cross-platform mobile apps (`Ionic` + `Angular` / `Next.js`) that feel native on every screen.
+- **AI-Powered Applications** — Custom LLM workflows, local/cloud AI assistants, automated evaluation & reporting pipelines, and computer-vision tooling plugged directly into product backends.
+- **APIs & Data Architecture** — Clean REST APIs, schema migrations, UTC-safe time-series handling, and predictable state management across frontend and backend.
 
 ---
 
-### 💻 Tech Stack
+### Work With Me
 
-| Category | Technologies & Frameworks |
+Available for **freelance builds, MVP-to-production launches, and technical consulting**, as well as **full-stack engineering roles**.
+
+- **For Founders & Businesses:** Fixed-scope MVPs, internal tools/ERPs, mobile & PWA apps, or adding AI features to an existing product.
+- **For Engineering Teams:** Ownership across frontend, backend, database migrations, and deployment without hand-holding.
+- **Reach out:** Message me directly on [LinkedIn](https://www.linkedin.com/in/sachinpandit1) with a quick note on what you're building and your timeline.
+
+---
+
+### Tech Stack
+
+| Layer | Tools & Frameworks |
 | :--- | :--- |
-| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat&logo=ionic&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwind-css&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white) |
-| **Database & ORMs** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white) ![Alembic](https://img.shields.io/badge/Alembic-000000?style=flat&logo=alembic&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white) |
-| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-34A853?style=flat&logo=androidstudio&logoColor=white) |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api?username=SachinPandit13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&include_all_commits=true" alt="Sachin's GitHub Stats" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SachinPandit13&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26" alt="Top Languages" />
-
-</div>
-
----
+| **Frontend, Mobile & PWA** | `Next.js` `React` `Angular` `Ionic` `TypeScript` `Tailwind CSS` |
+| **Backend & AI** | `Python` `FastAPI` `Django` `Node.js` `NestJS` `Express` `Pydantic` |
+| **Database & Migrations** | `PostgreSQL` `MySQL` `SQLAlchemy` `Alembic` `Sequelize CLI` |
+| **Tooling & Delivery** | `Git` `GitHub` `Android Studio` |
